@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Vespera Rain Hotel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- ================================
+         NAVIGATION BAR
+    ================================= -->
+
+    <header>
+        <nav class="navbar navbar-expand-lg vespera-navbar">
+            <div class="container">
+
+                <a class="navbar-brand" href="../index.html">
+                    VESPERA RAIN
+                    <span>HOTEL</span>
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent"
+                    aria-controls="navbarContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="rooms.html">Rooms</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-4">
+                            <a href="calculator.html" class="nav-button">
+                                Calculate Your Stay
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE BANNER -->
+
+        <section class="page-hero">
+            <div class="container">
+                <p class="page-hero-eyebrow">GET IN TOUCH</p>
+                <h1>
+                    Contact <span>Us.</span>
+                </h1>
+                <p class="page-hero-description">
+                    We’re here to assist with your inquiries, bookings, or
+                    any special requests.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- CONTACT CONTENT -->
+
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <!-- CONTACT FORM -->
+                    <div class="col-lg-7 reveal">
+                        <form id="contactForm" class="contact-form-card" novalidate>
+                            <h3 class="mb-4">Send Us a Message</h3>
+
+                            <div class="row g-3">
+                                <div class="col-md-6 form-field">
+                                    <label for="name">NAME</label>
+                                    <input type="text" id="name" class="hotel-input" required>
+                                </div>
+                                <div class="col-md-6 form-field">
+                                    <label for="email">EMAIL</label>
+                                    <input type="email" id="email" class="hotel-input" required>
+                                </div>
+                                <div class="col-12 form-field">
+                                    <label for="message">MESSAGE</label>
+                                    <textarea id="message" class="hotel-input" rows="4" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="dark-button">Send Message</button>
+                                </div>
+                            </div>
+                            <div id="formFeedback" class="mt-3 text-success d-none">
+                                <i class="bi bi-check-circle"></i> Thank you! Your message has been received.
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- INFO -->
+                    <div class="col-lg-5 reveal">
+                        <div class="process-card h-100">
+                            <h3>Hotel Information</h3>
+                            <p class="mb-4">Reach out to our front desk directly for immediate assistance or reservations.</p>
+
+                            <ul style="color: #77756F;">
+                                <li><i class="bi bi-geo-alt"></i> Vespera Rain Hotel, Philippines</li>
+                                <li><i class="bi bi-envelope"></i> hello@vesperarainhotel.com</li>
+                                <li><i class="bi bi-telephone"></i> 0916 284 7499</li>
+                            </ul>
+
+                            <h4 class="mt-4 mb-3">Operating Hours</h4>
+                            <table class="hours-table">
+                                <tr><td>Front Desk</td><td>24/7</td></tr>
+                                <tr><td>Restaurant</td><td>6:00 AM – 10:00 PM</td></tr>
+                                <tr><td>Concierge</td><td>7:00 AM – 9:00 PM</td></tr>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer class="footer-section">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <a href="../index.html" class="footer-brand">
+                        VESPERA RAIN
+                        <span>HOTEL</span>
+                    </a>
+                    <p class="footer-description">
+                        A place where timeless elegance meets
+                        exceptional hospitality. Experience comfort
+                        and create memories worth remembering.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms &amp; Rates</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Hotel Guide</h4>
+                    <ul class="footer-links">
+                        <li><a href="operations.html">Operations</a></li>
+                        <li><a href="housekeeping.html">Housekeeping</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="calculator.html">Bill Calculator</a></li>
+                        <li><a href="services.html">Policies</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Get in Touch</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Vespera Rain Hotel, Philippines</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope"></i>
+                            <span>hello@vesperarainhotel.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone"></i>
+                            <span>0916 284 7499</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="footerYear">2026</span> Vespera Rain Hotel. All rights reserved.</p>
+                <p>Designed with care and hospitality.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('formFeedback').classList.remove('d-none');
+            e.target.reset();
+        });
+    </script>
+
+</body>
+</html>

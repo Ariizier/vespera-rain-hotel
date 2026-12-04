@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bill Calculator | Vespera Rain Hotel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- ================================
+         NAVIGATION BAR
+    ================================= -->
+
+    <header>
+        <nav class="navbar navbar-expand-lg vespera-navbar">
+            <div class="container">
+
+                <a class="navbar-brand" href="../index.html">
+                    VESPERA RAIN
+                    <span>HOTEL</span>
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent"
+                    aria-controls="navbarContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="rooms.html">Rooms</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-4">
+                            <a href="calculator.html" class="nav-button active" aria-current="page">
+                                Calculate Your Stay
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE BANNER -->
+
+        <section class="page-hero">
+            <div class="container">
+                <p class="page-hero-eyebrow">HOTEL OPERATIONS GUIDE</p>
+                <h1>
+                    Bill <span>Calculator.</span>
+                </h1>
+                <p class="page-hero-description">
+                    Build a sample bill the way our front desk does:
+                    choose a room, add extras, and let the math handle
+                    service charge and VAT.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- CALCULATOR -->
+
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <!-- FORM -->
+                    <div class="col-lg-6 reveal">
+
+                        <p class="section-eyebrow">STAY DETAILS</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Plan Your <span>Bill.</span>
+                        </h2>
+                        <p class="section-description mb-4">
+                            Fill in the sample guest details. This form
+                            demonstrates how a front desk computes a
+                            folio — no real reservation is made.
+                        </p>
+
+                        <form class="bill-form-card" id="billForm" novalidate>
+
+                            <div class="form-row">
+
+                                <div class="form-field">
+                                    <label for="guestName">GUEST NAME</label>
+                                    <input type="text" id="guestName" class="hotel-input" placeholder="e.g. Maria Santos">
+                                    <small>Letters and spaces only.</small>
+                                    <span class="error-message">Please enter the guest's name (letters only).</span>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="roomType">ROOM TYPE</label>
+                                    <select id="roomType" class="hotel-select">
+                                        <option value="2500">Standard Room — ₱2,500 / night</option>
+                                        <option value="2800">Garden Twin Room — ₱2,800 / night</option>
+                                        <option value="3500">Deluxe Room — ₱3,500 / night</option>
+                                        <option value="4200">Family Loft Room — ₱4,200 / night</option>
+                                        <option value="5500">Executive Suite — ₱5,500 / night</option>
+                                        <option value="7200">Rainforest Villa — ₱7,200 / night</option>
+                                        <option value="8500">Presidential Suite — ₱8,500 / night</option>
+                                    </select>
+                                    <span class="error-message">Please choose a room type.</span>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="nights">NUMBER OF NIGHTS</label>
+                                    <input type="number" id="nights" class="hotel-input" placeholder="e.g. 3" min="1" max="30">
+                                    <small>Between 1 and 30 nights.</small>
+                                    <span class="error-message">Nights must be a whole number from 1 to 30.</span>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="guests">NUMBER OF GUESTS</label>
+                                    <input type="number" id="guests" class="hotel-input" placeholder="e.g. 2" min="1" max="10">
+                                    <small>Between 1 and 10 guests.</small>
+                                    <span class="error-message">Guests must be a whole number from 1 to 10.</span>
+                                </div>
+
+                                <div class="form-field full">
+                                    <label>OPTIONAL EXTRAS</label>
+                                    <div class="extras-list">
+
+                                        <div class="extras-item">
+                                            <input type="checkbox" id="extraBreakfast" data-price="500">
+                                            <label for="extraBreakfast">Breakfast buffet</label>
+                                            <span class="extra-price">₱500 / guest / night</span>
+                                        </div>
+
+                                        <div class="extras-item">
+                                            <input type="checkbox" id="extraLaundry" data-price="350">
+                                            <label for="extraLaundry">Laundry service</label>
+                                            <span class="extra-price">₱350 flat</span>
+                                        </div>
+
+                                        <div class="extras-item">
+                                            <input type="checkbox" id="extraTransfer" data-price="1200">
+                                            <label for="extraTransfer">Airport transfer</label>
+                                            <span class="extra-price">₱1,200 flat</span>
+                                        </div>
+
+                                    </div>
+                                    <small>Sample add-ons our front desk may add to a folio.</small>
+                                </div>
+
+                                <div class="form-field full">
+                                    <label for="promoCode">PROMO CODE (OPTIONAL)</label>
+                                    <input type="text" id="promoCode" class="hotel-input" placeholder="Enter code (try VESPERA10)">
+                                    <small>VESPERA10 = 10% off the subtotal, applied before taxes.</small>
+                                </div>
+
+                                <div class="form-field full">
+                                    <label>LIVE ROOM SUBTOTAL (BEFORE TAXES)</label>
+                                    <div class="form-summary">
+                                        <span>ROOM × NIGHTS + EXTRAS</span>
+                                        <strong id="liveSubtotal">₱0</strong>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <button type="submit" class="submit-button">
+                                <i class="bi bi-receipt"></i>
+                                COMPUTE &amp; SHOW RECEIPT
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <!-- INFO PANEL -->
+                    <div class="col-lg-5 offset-lg-1 reveal">
+
+                        <p class="section-eyebrow">HOW THE BILL IS COMPUTED</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Transparent <span>Math.</span>
+                        </h2>
+
+                        <div class="hk-side-card mb-4">
+                            <h3>Step by Step</h3>
+                            <ol class="ps-3 mb-0" style="color:#77756F; font-size:13px; line-height:2;">
+                                <li>Room rate × number of nights = room subtotal</li>
+                                <li>Add selected extras (breakfast, laundry, transfer)</li>
+                                <li>Apply any promo discount to the subtotal</li>
+                                <li>Service charge: 10% of the discounted subtotal</li>
+                                <li>VAT: 12% of (discounted subtotal + service charge)</li>
+                                <li>Total = subtotal + service charge + VAT</li>
+                            </ol>
+                        </div>
+
+                        <div class="hk-note">
+                            <i class="bi bi-info-circle"></i>
+                            <p>
+                                This is an academic demonstration of hotel
+                                billing. No real payment is processed and no
+                                reservation is made. The rates, taxes, and
+                                promo code are sample values.
+                            </p>
+                        </div>
+
+                        <div class="hk-note mt-3">
+                            <i class="bi bi-printer"></i>
+                            <p>
+                                After computing, a sample receipt appears below.
+                                Use the Print Receipt button for a clean,
+                                print-friendly copy — just like a real folio.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- RECEIPT -->
+
+        <section class="receipt-section section-padding" id="receiptSection">
+            <div class="container">
+
+                <div class="receipt-empty" id="receiptEmpty">
+                    <i class="bi bi-receipt"></i>
+                    <h3>No Bill Computed Yet</h3>
+                    <p>
+                        Fill in the form above and press
+                        <strong>Compute &amp; Show Receipt</strong> to generate
+                        a sample hotel folio.
+                    </p>
+                    <a href="#billForm" class="dark-button">Back to the Form</a>
+                </div>
+
+                <div class="receipt-card d-none" id="receiptCard">
+
+                    <div class="receipt-head">
+                        <div>
+                            <h3>Vespera Rain Hotel</h3>
+                            <p>Guest Sample Folio — For Academic Purposes Only</p>
+                            <p>Vespera Rain Hotel, Philippines</p>
+                        </div>
+                        <div class="receipt-id">
+                            <span>RECEIPT NO.</span>
+                            <strong id="receiptNo">VRH-0000</strong>
+                        </div>
+                    </div>
+
+                    <div class="receipt-guests">
+                        <div>
+                            <span>GUEST NAME</span>
+                            <strong id="rGuestName">—</strong>
+                        </div>
+                        <div>
+                            <span>ROOM TYPE</span>
+                            <strong id="rRoomType">—</strong>
+                        </div>
+                        <div>
+                            <span>STAY LENGTH</span>
+                            <strong id="rStay">—</strong>
+                        </div>
+                    </div>
+
+                    <table class="receipt-table">
+                        <thead>
+                            <tr>
+                                <th>DESCRIPTION</th>
+                                <th>AMOUNT</th>
+                            </tr>
+                        </thead>
+                        <tbody id="receiptLines"></tbody>
+                    </table>
+
+                    <div class="receipt-totals">
+                        <div class="receipt-totals-row">
+                            <span>Subtotal</span>
+                            <span id="rSubtotal">₱0.00</span>
+                        </div>
+                        <div class="receipt-totals-row" id="rDiscountRow">
+                            <span>Promo Discount (VESPERA10)</span>
+                            <span id="rDiscount">−₱0.00</span>
+                        </div>
+                        <div class="receipt-totals-row">
+                            <span>Service Charge (10%)</span>
+                            <span id="rService">₱0.00</span>
+                        </div>
+                        <div class="receipt-totals-row">
+                            <span>VAT (12%)</span>
+                            <span id="rVat">₱0.00</span>
+                        </div>
+                        <div class="receipt-totals-row grand">
+                            <span>Total Amount Due</span>
+                            <span class="amount" id="rTotal">₱0.00</span>
+                        </div>
+                    </div>
+
+                    <p class="receipt-note">
+                        This sample folio was generated in the browser for a
+                        school project. It reflects how a hotel front desk
+                        computes charges: room subtotal + extras, promo
+                        discount, 10% service charge, and 12% VAT. No payment
+                        was taken and no reservation exists.
+                    </p>
+
+                    <div class="receipt-actions">
+                        <button type="button" class="dark-button" id="printReceiptBtn">
+                            <i class="bi bi-printer"></i>
+                            Print Receipt
+                        </button>
+                        <a href="#billForm" class="dark-button" style="background-color: var(--secondary-color); color: var(--primary-color);">
+                            Compute Another
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer class="footer-section">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <a href="../index.html" class="footer-brand">
+                        VESPERA RAIN
+                        <span>HOTEL</span>
+                    </a>
+                    <p class="footer-description">
+                        A place where timeless elegance meets
+                        exceptional hospitality. Experience comfort
+                        and create memories worth remembering.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms &amp; Rates</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Hotel Guide</h4>
+                    <ul class="footer-links">
+                        <li><a href="operations.html">Operations</a></li>
+                        <li><a href="housekeeping.html">Housekeeping</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="calculator.html">Bill Calculator</a></li>
+                        <li><a href="services.html">Policies</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Get in Touch</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Vespera Rain Hotel, Philippines</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope"></i>
+                            <span>hello@vesperarainhotel.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone"></i>
+                            <span>0916 284 7499</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="footerYear">2026</span> Vespera Rain Hotel. All rights reserved.</p>
+                <p>Designed with care and hospitality.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/calculator.js"></script>
+
+</body>
+</html>

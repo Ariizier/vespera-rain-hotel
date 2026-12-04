@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Operations | Vespera Rain Hotel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- ================================
+         NAVIGATION BAR
+    ================================= -->
+
+    <header>
+        <nav class="navbar navbar-expand-lg vespera-navbar">
+            <div class="container">
+
+                <a class="navbar-brand" href="../index.html">
+                    VESPERA RAIN
+                    <span>HOTEL</span>
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent"
+                    aria-controls="navbarContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="rooms.html">Rooms</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-4">
+                            <a href="calculator.html" class="nav-button">
+                                Calculate Your Stay
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE BANNER -->
+
+        <section class="page-hero">
+            <div class="container">
+                <p class="page-hero-eyebrow">BEHIND EVERY GREAT STAY</p>
+                <h1>
+                    Hotel <span>Operations.</span>
+                </h1>
+                <p class="page-hero-description">
+                    How our front desk, housekeeping, and billing teams work
+                    together, step by step, to turn an arrival into a
+                    flawless stay.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- INTRO -->
+
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="section-eyebrow">THE GUEST JOURNEY</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Three Teams, One <span>Experience.</span>
+                        </h2>
+                        <p class="section-description">
+                            A guest's stay passes through three departments.
+                            Each follows a clear process, so nothing is left
+                            to chance. Click any step below to trace it.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4 mt-2">
+
+                    <div class="col-md-4 reveal">
+                        <div class="process-card">
+                            <div class="process-icon"><i class="bi bi-person-workspace"></i></div>
+                            <h3>Front Desk</h3>
+                            <p>
+                                The first and last handshake: reservations,
+                                check-in, requests during the stay, and
+                                check-out with settlement of the folio.
+                            </p>
+                            <a class="text-link" href="#frontDeskFlow" style="margin-top:0;">View Process <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 reveal">
+                        <div class="process-card">
+                            <div class="process-icon"><i class="bi bi-clipboard-check"></i></div>
+                            <h3>Housekeeping</h3>
+                            <p>
+                                The invisible craft: inspecting, cleaning,
+                                and preparing every room to standard before
+                                a guest ever sees it.
+                            </p>
+                            <a class="text-link" href="housekeeping.html" style="margin-top:0;">Open Checklist <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 reveal">
+                        <div class="process-card">
+                            <div class="process-icon"><i class="bi bi-receipt"></i></div>
+                            <h3>Billing</h3>
+                            <p>
+                                Every charge, computed clearly: room nights,
+                                extras, service charge, and VAT, summed into
+                                a transparent folio.
+                            </p>
+                            <a class="text-link" href="calculator.html" style="margin-top:0;">Try the Calculator <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FRONT DESK FLOW -->
+
+        <section class="process-section section-padding" id="frontDeskFlow">
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5 reveal">
+                        <p class="section-eyebrow">PROCESS GUIDE 01</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Front Desk <span>Process.</span>
+                        </h2>
+                        <p class="section-description mb-4">
+                            From reservation to farewell, the front desk owns
+                            the guest's journey. Follow the flow below.
+                        </p>
+
+                        <div class="process-card">
+                            <h3>Why It Matters</h3>
+                            <p style="margin-bottom: 12px;">
+                                A smooth check-in sets the tone for the whole
+                                stay, and a friendly check-out is the final
+                                impression guests carry home.
+                            </p>
+                            <p class="mb-0">
+                                Sample procedure for a boutique hotel, shown
+                                with a clickable flow you can trace.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 reveal">
+                        <div class="process-card">
+                            <h3>Step-by-Step Flow</h3>
+                            <p>Click each step to mark it as traced.</p>
+                            <ol class="flow-steps">
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">1</span>
+                                    <p><strong>Reservation received.</strong> A guest books by phone, email, or walk-in; the room type and dates are noted.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">2</span>
+                                    <p><strong>Room assignment.</strong> A clean, vacant room of the right type is assigned from the housekeeping board.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">3</span>
+                                    <p><strong>Check-in &amp; verification.</strong> ID details are recorded, the folio is opened, and a key card is issued.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">4</span>
+                                    <p><strong>During the stay.</strong> Requests (extra pillows, laundry, dining) are logged and posted to the folio.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">5</span>
+                                    <p><strong>Check-out &amp; billing.</strong> The folio is reviewed, charges are settled, and the key is returned.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">6</span>
+                                    <p><strong>Room handover.</strong> The room status flips to "dirty" so housekeeping can prepare it for the next guest.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">7</span>
+                                    <p><strong>Feedback &amp; records.</strong> The stay is archived and feedback is noted for continuous improvement.</p>
+                                </li>
+                            </ol>
+                            <p class="flow-hint">
+                                <i class="bi bi-cursor"></i>
+                                Tip: click a step to trace it. Steps reset when the page reloads.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- HOUSEKEEPING FLOW -->
+
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="row g-5 flex-lg-row-reverse">
+
+                    <div class="col-lg-5 reveal">
+                        <p class="section-eyebrow">PROCESS GUIDE 02</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Housekeeping <span>Process.</span>
+                        </h2>
+                        <p class="section-description mb-4">
+                            Before any guest arrives, a room must pass through
+                            a disciplined cleaning flow.
+                        </p>
+
+                        <div class="process-card">
+                            <h3>Team Coordination</h3>
+                            <p style="margin-bottom: 12px;">
+                                Housekeeping updates the room-status board so
+                                the front desk only assigns rooms marked
+                                clean and vacant.
+                            </p>
+                            <p class="mb-0">
+                                See the full interactive checklist on the
+                                <a href="housekeeping.html" style="color: var(--accent-color);">Housekeeping page</a>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 reveal">
+                        <div class="process-card">
+                            <h3>Step-by-Step Flow</h3>
+                            <p>Click each step to mark it as traced.</p>
+                            <ol class="flow-steps">
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">1</span>
+                                    <p><strong>Status check.</strong> Morning meeting reviews which rooms are due out, due in, or stayover.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">2</span>
+                                    <p><strong>Room entry.</strong> Entry follows hotel policy: knock, announce, and log the time.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">3</span>
+                                    <p><strong>Cleaning sequence.</strong> Dust, wipe, vacuum, and mop, always from cleanest to dirtiest area.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">4</span>
+                                    <p><strong>Amenities &amp; linens.</strong> Beds are made to standard; towels and amenities are restocked.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">5</span>
+                                    <p><strong>Final inspection.</strong> A supervisor checks against the checklist before status flips to "clean."</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">6</span>
+                                    <p><strong>Board update.</strong> The room is reported ready, opening it for new assignment.</p>
+                                </li>
+                            </ol>
+                            <p class="flow-hint">
+                                <i class="bi bi-cursor"></i>
+                                Tip: click a step to trace it. Steps reset when the page reloads.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BILLING FLOW -->
+
+        <section class="process-section section-padding">
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5 reveal">
+                        <p class="section-eyebrow">PROCESS GUIDE 03</p>
+                        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">
+                            Billing <span>Process.</span>
+                        </h2>
+                        <p class="section-description mb-4">
+                            A guest folio grows throughout the stay and must
+                            be settled clearly at check-out.
+                        </p>
+
+                        <div class="process-card">
+                            <h3>Sample Charges</h3>
+                            <p style="margin-bottom: 12px;">
+                                Our sample folio uses a 10% service charge and
+                                12% VAT computed on the subtotal plus service
+                                charge.
+                            </p>
+                            <p class="mb-0">
+                                Compute a full sample bill on the
+                                <a href="calculator.html" style="color: var(--accent-color);">Bill Calculator page</a>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 reveal">
+                        <div class="process-card">
+                            <h3>Step-by-Step Flow</h3>
+                            <p>Click each step to mark it as traced.</p>
+                            <ol class="flow-steps">
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">1</span>
+                                    <p><strong>Folio opened.</strong> A folio is created at check-in and the room charge posts nightly.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">2</span>
+                                    <p><strong>Charges posted.</strong> Restaurant, laundry, and transfer charges are added as they happen.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">3</span>
+                                    <p><strong>Night audit.</strong> Each evening, charges are verified and the day's totals are reconciled.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">4</span>
+                                    <p><strong>Check-out review.</strong> The folio is walked through with the guest, line by line, before payment.</p>
+                                </li>
+                                <li class="flow-step" tabindex="0">
+                                    <span class="step-marker">5</span>
+                                    <p><strong>Payment &amp; receipt.</strong> Payment is recorded and a receipt like our calculator's folio is issued.</p>
+                                </li>
+                            </ol>
+                            <p class="flow-hint">
+                                <i class="bi bi-cursor"></i>
+                                Tip: click a step to trace it. Steps reset when the page reloads.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="contact-section">
+            <div class="contact-overlay"></div>
+            <div class="container contact-content text-center">
+                <p class="section-eyebrow">SEE IT IN NUMBERS</p>
+                <h2>
+                    Watch the Hotel <span>Breathe.</span>
+                </h2>
+                <p>
+                    Our sample occupancy dashboard shows how today's
+                    operations look as live statistics.
+                </p>
+                <a href="dashboard.html" class="contact-button">
+                    Open the Dashboard
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer class="footer-section">
+        <div class="container">
+
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <a href="../index.html" class="footer-brand">
+                        VESPERA RAIN
+                        <span>HOTEL</span>
+                    </a>
+                    <p class="footer-description">
+                        A place where timeless elegance meets
+                        exceptional hospitality. Experience comfort
+                        and create memories worth remembering.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms &amp; Rates</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4>Hotel Guide</h4>
+                    <ul class="footer-links">
+                        <li><a href="operations.html">Operations</a></li>
+                        <li><a href="housekeeping.html">Housekeeping</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="calculator.html">Bill Calculator</a></li>
+                        <li><a href="services.html">Policies</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Get in Touch</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Vespera Rain Hotel, Philippines</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope"></i>
+                            <span>hello@vesperarainhotel.com</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-telephone"></i>
+                            <span>0916 284 7499</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="footerYear">2026</span> Vespera Rain Hotel. All rights reserved.</p>
+                <p>Designed with care and hospitality.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.flow-step').forEach((step) => {
+                const toggle = () => step.classList.toggle('done');
+                step.addEventListener('click', toggle);
+                step.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
