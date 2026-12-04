@@ -95,7 +95,7 @@
 
         <section class="page-hero">
             <div class="container">
-                <p class="page-hero-eyebrow">REAL-TIME ANALYTICS</p>
+                <p class="page-hero-eyebrow">LIVE CLIENT-SIDE ANALYTICS</p>
                 <h1>
                     Operations <span>Dashboard.</span>
                 </h1>
@@ -129,13 +129,13 @@
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <span>DEPARTURES</span>
-                            <h3>08</h3>
+                            <h3>8</h3>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
                         <div class="stat-card">
                             <span>CLEANING TASKS</span>
-                            <h3>05</h3>
+                            <h3>5</h3>
                         </div>
                     </div>
                 </div>
@@ -145,14 +145,18 @@
                     <div class="col-lg-8">
                         <div class="chart-card">
                             <h3>Weekly Occupancy Trend</h3>
-                            <canvas id="occupancyChart" height="250"></canvas>
+                            <div class="chart-box">
+                                <canvas id="occupancyChart" height="250"></canvas>
+                            </div>
                         </div>
                     </div>
                     <!-- DOUGHNUT CHART -->
                     <div class="col-lg-4">
                         <div class="chart-card">
                             <h3>Room Status</h3>
-                            <canvas id="statusChart" height="250"></canvas>
+                            <div class="chart-box">
+                                <canvas id="statusChart" height="250"></canvas>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -248,6 +252,7 @@
 
     <!-- Custom JavaScript -->
     <script src="../js/main.js"></script>
+    <script src="../js/data.js"></script>
     <script src="../js/dashboard.js"></script>
 
 </body>

@@ -1,23 +1,41 @@
 /* =========================================
    VESPERA RAIN HOTEL
    DASHBOARD — Chart.js implementations
+   Uses centralized sample dataset from data.js
 ========================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
 
+    // Load centralized sample data
+    const data = window.VESPEA_DATA || {};
+
+    // Populate KPI tiles from centralized data
+    if (data.kpis) {
+        const kpis = window.computeKPIs ? window.computeKPIs(data) : data.kpis;
+
+        // Update all KPI tiles
+        const statCards = document.querySelectorAll('.stat-card');
+        if (statCards.length >= 4) {
+            statCards[0].querySelector('h3').textContent = kpis.occupancyRate + '%'; // Occupancy
+            statCards[1].querySelector('h3').textContent = kpis.arrivals;           // Arrivals
+            statCards[2].querySelector('h3').textContent = kpis.departures;         // Departures
+            statCards[3].querySelector('h3').textContent = kpis.cleaningTasks;      // Cleaning Tasks
+        }
+    }
+
     // Bar Chart: Weekly Occupancy
     const occCanvas = document.getElementById('occupancyChart');
-    if (occCanvas) {
-        // Fix for "stretching very long": set a specific container height
-        occCanvas.parentNode.style.height = '300px';
+    if (occCanvas && data.weeklyOccupancy) {
+        // Chart height is controlled by the .chart-box container in CSS
+        // (340px desktop / 280px mobile), with maintainAspectRatio: false.
 
         new Chart(occCanvas.getContext('2d'), {
             type: 'bar',
             data: {
-                labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                labels: data.weeklyOccupancy.labels,
                 datasets: [{
                     label: 'Occupancy %',
-                    data: [65, 70, 75, 82, 95, 98, 90],
+                    data: data.weeklyOccupancy.data,
                     backgroundColor: '#C3A46D',
                     borderRadius: 4
                 }]
@@ -35,17 +53,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Doughnut Chart: Room Status
     const statusCanvas = document.getElementById('statusChart');
-    if (statusCanvas) {
-        // Fix for "stretching very long": set a specific container height
-        statusCanvas.parentNode.style.height = '300px';
+    if (statusCanvas && data.roomStatus) {
+        // Chart height is controlled by the .chart-box container in CSS
+        // (340px desktop / 280px mobile), with maintainAspectRatio: false.
 
         new Chart(statusCanvas.getContext('2d'), {
             type: 'doughnut',
             data: {
-                labels: ['Vacant Clean', 'Occupied', 'Cleaning'],
+                labels: data.roomStatus.labels,
                 datasets: [{
-                    data: [25, 60, 15],
-                    backgroundColor: ['#1D3028', '#C3A46D', '#E9E2D5'],
+                    data: data.roomStatus.data,
+                    backgroundColor: data.roomStatus.colors,
                     borderWidth: 0
                 }]
             },

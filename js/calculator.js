@@ -38,7 +38,7 @@ function getExtras() {
     return chosen;
 }
 
-/* ---- Live subtotal as the guest types ---- */
+/* ---- Live subtotal as the guest types (includes promo discount preview) ---- */
 
 function computeLiveSubtotal() {
     const rate = Number(document.getElementById('roomType').value);
@@ -55,7 +55,18 @@ function computeLiveSubtotal() {
         }
     });
 
-    document.getElementById('liveSubtotal').textContent = peso(subtotal);
+    // Apply promo discount preview if valid code entered
+    const promoInput = document.getElementById('promoCode').value.trim().toUpperCase();
+    const discountRate = PROMO_CODES[promoInput] || 0;
+    const discount = subtotal * discountRate;
+    const discountedSubtotal = subtotal - discount;
+
+    const liveEl = document.getElementById('liveSubtotal');
+    if (discountRate > 0) {
+        liveEl.innerHTML = `${peso(discountedSubtotal)} <span style="font-size:0.85em; color:#888;">(after ${Math.round(discountRate*100)}% promo)</span>`;
+    } else {
+        liveEl.textContent = peso(subtotal);
+    }
 }
 
 /* ---- Validation ---- */
@@ -71,7 +82,9 @@ function validateForm() {
     const nightsRaw = document.getElementById('nights').value;
     const guestsRaw = document.getElementById('guests').value;
 
-    const nameOk = /^[A-Za-z]+( [A-Za-z]+)*$/.test(name);
+    // Support international names: letters, spaces, hyphens, apostrophes, accented characters
+    // Unicode property escapes: \p{L} matches any Unicode letter
+    const nameOk = /^[\p{L}\s\-'.]+$/u.test(name) && name.length >= 2;
     const nightsOk = /^\d+$/.test(nightsRaw) && Number(nightsRaw) >= 1 && Number(nightsRaw) <= 30;
     const guestsOk = /^\d+$/.test(guestsRaw) && Number(guestsRaw) >= 1 && Number(guestsRaw) <= 10;
 
@@ -136,6 +149,7 @@ function computeBill(event) {
     fillReceipt({
         guestName, roomName, nights, guests, lines,
         subtotal, discount, hasPromo: discountRate > 0,
+        promoCode: discountRate > 0 ? promoInput : '',
         serviceCharge, vat, total
     });
 }
@@ -157,6 +171,8 @@ function fillReceipt(data) {
 
     const discountRow = document.getElementById('rDiscountRow');
     discountRow.style.display = data.hasPromo ? 'flex' : 'none';
+    document.getElementById('rDiscountLabel').textContent =
+        `Promo Discount (${data.promoCode})`;
     document.getElementById('rDiscount').textContent = '−' + peso(data.discount);
 
     document.getElementById('rService').textContent = peso(data.serviceCharge);
@@ -181,6 +197,9 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.extras-item input[type="checkbox"]').forEach((box) => {
         box.addEventListener('change', computeLiveSubtotal);
     });
+
+    // Promo code live preview
+    document.getElementById('promoCode').addEventListener('input', computeLiveSubtotal);
 
     document.getElementById('printReceiptBtn').addEventListener('click', () => window.print());
 });
